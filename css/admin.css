@@ -1,0 +1,14 @@
+* {
+    padding: 0;
+    margin: o;
+}
+
+.login-form form {
+    padding-top: 180px;
+    width: 400px;
+    margin: auto;
+}
+
+.text-red {
+ color: red !important;
+}
